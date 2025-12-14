@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Numerologist Paramjiit Siingh</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #667eea, #764ba2, #f7971e);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.2);
+      border-radius: 15px;
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    }
+
+    .card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 1.8rem;
+      font-weight: bold;
+      margin: 15px 0;
+      color: #ffe082;
+    }
+
+    .card button {
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      border: none;
+      padding: 10px 22px;
+      border-radius: 30px;
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .card button:hover {
+      background: linear-gradient(135deg, #0072ff, #00c6ff);
+    }
+
+    .contact {
+      text-align: center;
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.3);
+    }
+
+    .contact h2 {
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: transform 0.3s ease;
+    }
+
+    .contact a:hover {
+      transform: scale(1.08);
+    }
+
+    .whatsapp {
+      background: linear-gradient(135deg, #25D366, #128C7E);
+    }
+
+    .paytm {
+      background: linear-gradient(135deg, #00b9f1, #002e6e);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 25px;
+      font-size: 0.9rem;
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Numerologist Paramjiit Siingh</h1>
+      <p>Unlock the Power of Numbers for a Better Future</p>
+    </header>
+
+    <section class="cards">
+      <div class="card" onclick="selectService('Last 4 Digits Analysis')">
+        <h3>Last 4 Digits Check</h3>
+        <p>Numerology analysis based on the last four digits of your phone number.</p>
+        <div class="price">₹60</div>
+        <button>Choose Service</button>
+      </div>
+
+      <div class="card" onclick="selectService('Full Phone Number Analysis')">
+        <h3>Full Phone Number Check</h3>
+        <p>Complete numerology analysis of your full mobile number.</p>
+        <div class="price">₹295</div>
+        <button>Choose Service</button>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>Contact & Payment</h2>
+      <a href="https://wa.me/9592791315" target="_blank" class="whatsapp">Contact on WhatsApp</a>
+      <a href="#" class="paytm">Paytm: 9592791315</a>
+    </section>
+
+    <footer>
+      © 2025 Numerologist Paramjiit Siingh | All Rights Reserved
+    </footer>
+  </div>
+
+  <script>
+    function selectService(service) {
+      alert('You selected: ' + service + '\nPlease contact on WhatsApp to proceed.');
+    }
+  </script>
+
+</body>
+</html>
+```
